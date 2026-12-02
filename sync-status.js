@@ -1,5 +1,5 @@
 window.SYNC_STATUS = {
-  "updated": "2026-12-01T09:00:37.746831+00:00",
+  "updated": "2026-12-02T15:42:59.710319+00:00",
   "status": "failed",
   "schedule": "每天北京时间 03:23 左右；GitHub排队可能延迟",
   "added": 0,
@@ -35,7 +35,7 @@ window.SYNC_STATUS = {
       "detail": "已检查公开API，新图自动分类；颜色标签为图像估计",
       "errors": [
         {
-          "asset": "dashed_anti_skid_tiles",
+          "asset": "diamond_concrete_pavers",
           "error": "storage_budget_reached"
         }
       ]
@@ -47,8 +47,8 @@ window.SYNC_STATUS = {
       "url": "https://tietu.znzmo.com/",
       "mode": "公开线索",
       "added": 0,
-      "state": "no_entries",
-      "detail": "公开页面可访问，但未提取到符合条件的贴图详情；不计作新增素材"
+      "state": "restricted",
+      "detail": "无法核实原站robots规则，暂不采集页面"
     },
     {
       "id": "3d66",
