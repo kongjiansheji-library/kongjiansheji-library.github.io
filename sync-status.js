@@ -1,5 +1,5 @@
 window.SYNC_STATUS = {
-  "updated": "2026-12-06T01:04:08.943533+00:00",
+  "updated": "2026-12-07T01:20:18.884494+00:00",
   "status": "failed",
   "schedule": "每天北京时间 03:23 左右；GitHub排队可能延迟",
   "added": 0,
@@ -35,7 +35,7 @@ window.SYNC_STATUS = {
       "detail": "已检查公开API，新图自动分类；颜色标签为图像估计",
       "errors": [
         {
-          "asset": "diamond_concrete_pavers",
+          "asset": "red_brick_floor",
           "error": "storage_budget_reached"
         }
       ]
