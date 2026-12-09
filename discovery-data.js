@@ -1,6 +1,6 @@
 window.DISCOVERY_DATA = {
   "meta": {
-    "updated": "2026-12-08T06:30:05.977826+00:00",
+    "updated": "2026-12-09T04:11:38.152323+00:00",
     "total": 36
   },
   "items": [
