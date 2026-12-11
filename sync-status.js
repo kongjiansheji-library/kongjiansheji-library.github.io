@@ -1,5 +1,5 @@
 window.SYNC_STATUS = {
-  "updated": "2026-12-10T08:24:57.939484+00:00",
+  "updated": "2026-12-11T09:48:58.035518+00:00",
   "status": "failed",
   "schedule": "每天北京时间 03:23 左右；GitHub排队可能延迟",
   "added": 0,
