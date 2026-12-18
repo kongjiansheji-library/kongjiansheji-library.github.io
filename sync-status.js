@@ -1,5 +1,5 @@
 window.SYNC_STATUS = {
-  "updated": "2026-12-17T22:56:57.887996+00:00",
+  "updated": "2026-12-18T22:56:42.501916+00:00",
   "status": "failed",
   "schedule": "每天北京时间 03:23 左右；GitHub排队可能延迟",
   "added": 0,
@@ -29,7 +29,7 @@ window.SYNC_STATUS = {
       "detail": "已检查公开API，新图自动分类；颜色标签为图像估计",
       "errors": [
         {
-          "asset": "stadium_limestone_gravel_floor",
+          "asset": "japanese_wooden_wall",
           "error": "storage_budget_reached"
         }
       ]
