@@ -1,5 +1,5 @@
 window.SYNC_STATUS = {
-  "updated": "2026-12-18T22:56:42.501916+00:00",
+  "updated": "2026-12-19T22:23:55.845063+00:00",
   "status": "failed",
   "schedule": "每天北京时间 03:23 左右；GitHub排队可能延迟",
   "added": 0,
@@ -16,7 +16,13 @@ window.SYNC_STATUS = {
       "mode": "自动入库",
       "state": "error",
       "added": 0,
-      "detail": "<urlopen error timed out>"
+      "detail": "已检查公开API，新图自动分类；颜色标签为图像估计",
+      "errors": [
+        {
+          "asset": "Sign032B",
+          "error": "storage_budget_reached"
+        }
+      ]
     },
     {
       "id": "polyhaven",
