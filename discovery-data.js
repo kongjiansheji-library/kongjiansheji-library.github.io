@@ -1,7 +1,7 @@
 window.DISCOVERY_DATA = {
   "meta": {
-    "updated": "2026-12-22T01:40:40.307155+00:00",
-    "total": 36
+    "updated": "2026-12-22T23:54:25.145656+00:00",
+    "total": 47
   },
   "items": [
     {
@@ -399,6 +399,127 @@ window.DISCOVERY_DATA = {
       "kind": "原站素材线索",
       "license": "未转存图片；下载条件与授权以原站为准",
       "discovered": "2026-11-21T23:51:55.204204+00:00"
+    },
+    {
+      "id": "ref_158003d1724abb74",
+      "name": "深棕鳄鱼纹皮革材质纹理背景",
+      "url": "https://www.58pic.com/newpic/76694294.html",
+      "provider": "千图网",
+      "region": "国内",
+      "material": "皮革",
+      "kind": "原站素材线索",
+      "license": "未转存图片；下载条件与授权以原站为准",
+      "discovered": "2026-12-22T23:54:25.145420+00:00"
+    },
+    {
+      "id": "ref_83141151c300f38a",
+      "name": "赭红油蜡皮皮革材质纹理背景",
+      "url": "https://www.58pic.com/newpic/76694280.html",
+      "provider": "千图网",
+      "region": "国内",
+      "material": "皮革",
+      "kind": "原站素材线索",
+      "license": "未转存图片；下载条件与授权以原站为准",
+      "discovered": "2026-12-22T23:54:25.145438+00:00"
+    },
+    {
+      "id": "ref_8b9b850fa5e51466",
+      "name": "做旧蜡皮皮革材质纹理背景",
+      "url": "https://www.58pic.com/newpic/76694279.html",
+      "provider": "千图网",
+      "region": "国内",
+      "material": "皮革",
+      "kind": "原站素材线索",
+      "license": "未转存图片；下载条件与授权以原站为准",
+      "discovered": "2026-12-22T23:54:25.145441+00:00"
+    },
+    {
+      "id": "ref_9ab7d8258aed49ef",
+      "name": "米色亚麻平纹材质纹理背景",
+      "url": "https://www.58pic.com/newpic/76694277.html",
+      "provider": "千图网",
+      "region": "国内",
+      "material": "待分类",
+      "kind": "原站素材线索",
+      "license": "未转存图片；下载条件与授权以原站为准",
+      "discovered": "2026-12-22T23:54:25.145443+00:00"
+    },
+    {
+      "id": "ref_181498aaea93db8e",
+      "name": "棕色粗织麻布材质纹理背景",
+      "url": "https://www.58pic.com/newpic/76694274.html",
+      "provider": "千图网",
+      "region": "国内",
+      "material": "待分类",
+      "kind": "原站素材线索",
+      "license": "未转存图片；下载条件与授权以原站为准",
+      "discovered": "2026-12-22T23:54:25.145445+00:00"
+    },
+    {
+      "id": "ref_405af890e28c349a",
+      "name": "素白薄纱层叠材质纹理背景",
+      "url": "https://www.58pic.com/newpic/76694273.html",
+      "provider": "千图网",
+      "region": "国内",
+      "material": "待分类",
+      "kind": "原站素材线索",
+      "license": "未转存图片；下载条件与授权以原站为准",
+      "discovered": "2026-12-22T23:54:25.145447+00:00"
+    },
+    {
+      "id": "ref_142513fabe8e3cf3",
+      "name": "竹竿竖列材质纹理背景素材",
+      "url": "https://www.58pic.com/newpic/76694272.html",
+      "provider": "千图网",
+      "region": "国内",
+      "material": "待分类",
+      "kind": "原站素材线索",
+      "license": "未转存图片；下载条件与授权以原站为准",
+      "discovered": "2026-12-22T23:54:25.145448+00:00"
+    },
+    {
+      "id": "ref_3f9df36aa894c8d9",
+      "name": "竹排帘材质纹理背景素材",
+      "url": "https://www.58pic.com/newpic/76694270.html",
+      "provider": "千图网",
+      "region": "国内",
+      "material": "待分类",
+      "kind": "原站素材线索",
+      "license": "未转存图片；下载条件与授权以原站为准",
+      "discovered": "2026-12-22T23:54:25.145449+00:00"
+    },
+    {
+      "id": "ref_20c2cccec7547c6d",
+      "name": "深棕旧木纹材质纹理背景素材",
+      "url": "https://www.58pic.com/newpic/76694269.html",
+      "provider": "千图网",
+      "region": "国内",
+      "material": "木纹",
+      "kind": "原站素材线索",
+      "license": "未转存图片；下载条件与授权以原站为准",
+      "discovered": "2026-12-22T23:54:25.145451+00:00"
+    },
+    {
+      "id": "ref_df6f95f465b33766",
+      "name": "浅棕木纹材质纹理背景素材",
+      "url": "https://www.58pic.com/newpic/76694266.html",
+      "provider": "千图网",
+      "region": "国内",
+      "material": "木纹",
+      "kind": "原站素材线索",
+      "license": "未转存图片；下载条件与授权以原站为准",
+      "discovered": "2026-12-22T23:54:25.145452+00:00"
+    },
+    {
+      "id": "ref_c144d5ae5f2b946e",
+      "name": "蓝灰锈斑金属材质纹理背景",
+      "url": "https://www.58pic.com/newpic/76694263.html",
+      "provider": "千图网",
+      "region": "国内",
+      "material": "金属",
+      "kind": "原站素材线索",
+      "license": "未转存图片；下载条件与授权以原站为准",
+      "discovered": "2026-12-22T23:54:25.145453+00:00"
     }
   ]
 };
