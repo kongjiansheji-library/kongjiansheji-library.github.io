@@ -1,9 +1,9 @@
 window.SYNC_STATUS = {
-  "updated": "2026-12-22T23:54:25.145656+00:00",
+  "updated": "2026-12-23T23:47:26.979665+00:00",
   "status": "failed",
   "schedule": "每天北京时间 03:23 左右；GitHub排队可能延迟",
   "added": 0,
-  "added_references": 11,
+  "added_references": 0,
   "auto_total": 964,
   "asset_mb": 920.0,
   "budget_mb": 920,
@@ -126,9 +126,9 @@ window.SYNC_STATUS = {
       "region": "国内",
       "url": "https://www.58pic.com/",
       "mode": "公开线索",
-      "added": 11,
-      "state": "ok",
-      "detail": "已读取公开详情链接，未下载或转存原图"
+      "added": 0,
+      "state": "no_entries",
+      "detail": "公开页面可访问，但未提取到符合条件的贴图详情；不计作新增素材"
     },
     {
       "id": "ibaotu",
