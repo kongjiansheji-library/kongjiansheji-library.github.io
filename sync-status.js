@@ -1,5 +1,5 @@
 window.SYNC_STATUS = {
-  "updated": "2026-12-23T23:47:26.979665+00:00",
+  "updated": "2026-12-24T23:38:51.597331+00:00",
   "status": "failed",
   "schedule": "每天北京时间 03:23 左右；GitHub排队可能延迟",
   "added": 0,
@@ -19,7 +19,7 @@ window.SYNC_STATUS = {
       "detail": "已检查公开API，新图自动分类；颜色标签为图像估计",
       "errors": [
         {
-          "asset": "Sign032B",
+          "asset": "ChristmasTreeOrnament024",
           "error": "storage_budget_reached"
         }
       ]
