@@ -1,5 +1,5 @@
 window.SYNC_STATUS = {
-  "updated": "2026-12-31T00:33:48.553288+00:00",
+  "updated": "2027-01-01T00:50:29.768506+00:00",
   "status": "failed",
   "schedule": "每天北京时间 03:23 左右；GitHub排队可能延迟",
   "added": 0,
@@ -16,7 +16,13 @@ window.SYNC_STATUS = {
       "mode": "自动入库",
       "state": "error",
       "added": 0,
-      "detail": "<urlopen error timed out>"
+      "detail": "已检查公开API，新图自动分类；颜色标签为图像估计",
+      "errors": [
+        {
+          "asset": "Cardboard006",
+          "error": "storage_budget_reached"
+        }
+      ]
     },
     {
       "id": "polyhaven",
@@ -29,7 +35,7 @@ window.SYNC_STATUS = {
       "detail": "已检查公开API，新图自动分类；颜色标签为图像估计",
       "errors": [
         {
-          "asset": "wet_mossy_concrete_wall",
+          "asset": "kyrenia_castle_wall",
           "error": "storage_budget_reached"
         }
       ]
